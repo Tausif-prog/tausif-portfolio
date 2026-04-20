@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tausif | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* --- MODERN UI STYLING --- */
+        :root {
+            --primary: #2563eb;
+            --bg: #f1f5f9;
+            --text: #0f172a;
+            --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; scroll-behavior: smooth; }
+
+        body { background-color: var(--bg); color: var(--text); }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        nav a { text-decoration: none; color: var(--text); margin-left: 20px; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+
+        /* Hero Section */
+        header.hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 100px 20px;
+            background: white;
+            clip-path: ellipse(150% 100% at 50% 0%); /* Stylish curved bottom */
+        }
+
+        .profile-pic {
+            width: 160px;
+            height: 160px;
+            border-radius: 30px; /* Modern rounded corners (not a circle) */
+            object-fit: cover;
+            border: 5px solid #fff;
+            box-shadow: var(--card-shadow);
+            margin-bottom: 20px;
+        }
+
+        /* About Section */
+        .section { padding: 80px 10%; max-width: 1200px; margin: auto; }
+        .about-text { font-size: 1.1rem; line-height: 1.8; text-align: center; color: #475569; }
+
+        /* Project Cards Layout */
+        .project-list {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .project-item {
+            display: flex;
+            align-items: center;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--card-shadow);
+            transition: 0.4s;
+            border: 1px solid transparent;
+        }
+
+        .project-item:hover {
+            transform: scale(1.02);
+            border-color: var(--primary);
+        }
+
+        .project-info { flex: 1; }
+        .project-info h3 { font-size: 1.5rem; margin-bottom: 10px; color: var(--primary); }
+        
+        /* Links Button */
+        .github-link {
+            padding: 10px 20px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        .disabled-btn { background: #cbd5e1; color: #64748b; cursor: not-allowed; }
+
+        /* Contact Form */
+        form {
+            background: white;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: var(--card-shadow);
+            max-width: 600px;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 2px solid #f1f5f9;
+            border-radius: 12px;
+            outline: none;
+            background: #f8fafc;
+        }
+
+        input:focus { border-color: var(--primary); }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+
+        footer { text-align: center; padding: 50px; opacity: 0.5; font-size: 0.9rem; }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div style="font-weight: 600; font-size: 1.3rem;">md tausif</div>
+        <div>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <img src="tausif.jpeg" alt="md tausif" class="profile-pic">
+        <h1 style="font-size: 2.5rem;">Md tausif</h1>
+        <p style="color: var(--primary); font-weight: 600;"> CST Student</p>
+    </header>
+
+    <section class="section" id="about">
+        <h2 style="text-align: center; margin-bottom: 30px;">About Me</h2>
+        <p class="about-text">
+            Driven by curiosity and a love for code, I specialize in creating responsive web interfaces that work seamlessly across all devices. As a student developer, I enjoy the challenge of learning new frameworks and applying them to real-world projects, like my Meme Generator. My goal is to bridge the gap between complex backend logic and elegant frontend design, always striving for code quality and efficiency
+        </p>
+    </section>
+
+    <section class="section" id="projects">
+        <h2 style="text-align: center; margin-bottom: 50px;">Selected Projects</h2>
+        
+        <div class="project-list">
+            
+            <div class="project-item">
+                <div class="project-info">
+                    <h3>Hotel management website</h3>
+                    <p>A dynamic web application built using JavaScript that allows users to create memes on the fly.</p>
+                    <a href="#" target="_blank" class="github-link">View Live Project →</a>
+                </div>
+            </div>
+
+
+            <div class="project-item">
+                <div class="project-info">
+                    <h3>E-Commerce Interface</h3>
+                    <p>A placeholder for a responsive online store front-end project.</p>
+                    <a href="#" target="_blank" class="github-link">GitHub Source →</a>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-info">
+                    <h3>Weather Tracking Tool</h3>
+                    <p>A simple application to fetch real-time weather updates via API.</p>
+                    <a href="#" target="_blank" class="github-link">GitHub Source →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2 style="text-align: center; margin-bottom: 40px;">Get In Touch</h2>
+        <form id="contactForm">
+            <input type="text" id="userName" placeholder="Your Full Name" required>
+            <input type="email" placeholder="Your Email Address" required>
+            <textarea rows="5" placeholder="Message Details..." required></textarea>
+            <button type="submit">Submit Form</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Md tausif. Portfolio Assignment</p>
+    </footer>
+
+    <script>
+        // Form Interaction with Popup
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('userName').value;
+            alert("Hi " + name + "! Your form has been received successfully.");
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
